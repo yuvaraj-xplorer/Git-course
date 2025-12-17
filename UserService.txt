@@ -2,3 +2,5 @@ Get user data....
 process the data
 
 create new avatar
+
+feature v1.2
